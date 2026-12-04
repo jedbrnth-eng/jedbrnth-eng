@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.jpg" alt="Jed Brown: software, product, systems. Bangkok to Las Vegas." width="100%" />
+  <img src="./assets/hero.jpg" alt="Jed Brown: a sticker-covered laptop on a desk against an oxblood wall." width="100%" />
 </p>
 
 ### Hi, I'm Jed.
