@@ -12,6 +12,7 @@ I build Mac apps, local AI tools, and the software behind my own businesses. Mor
   <a href="https://github.com/jedbrnth-eng/lucid-live-wallpaper"><b>Lucid (open source)</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/jedbrnth-eng/sendit"><b>SendIt (game)</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/jedbrnth-eng/rave-live"><b>RAVE LIVE (open source)</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/jedbrnth-eng/bettermusicmac"><b>BetterMusicMac</b></a> &nbsp;·&nbsp;
   <a href="https://jedhustles.com/"><b>Jed Hustles</b></a> &nbsp;·&nbsp;
   <a href="https://instagram.com/jedbrnlab"><b>Instagram (@jedbrnlab)</b></a>
 </p>
@@ -20,7 +21,7 @@ I build Mac apps, local AI tools, and the software behind my own businesses. Mor
 
 ### Selected work
 
-My apps and games are open source under GPL-3.0, and No Cap under Apache-2.0. Use them, learn from them, and send improvements back to the project instead of copying it.
+My apps and games are open source under GPL-3.0 and No Cap under Apache-2.0. BetterMusicMac is source-available under PolyForm Noncommercial. Use them, learn from them, and send improvements back to the project instead of copying it.
 
 <table>
   <tr>
@@ -66,9 +67,20 @@ My apps and games are open source under GPL-3.0, and No Cap under Apache-2.0. Us
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="150" valign="top"><img src="./assets/icon-bettermusicmac.png" alt="BetterMusicMac app icon" width="120" /></td>
+    <td valign="top">
+      <b><a href="https://github.com/jedbrnth-eng/bettermusicmac">BetterMusicMac</a></b> &nbsp;<code>Electron</code> <code>JavaScript</code> <code>macOS</code> &nbsp;<sub>source-available · PolyForm Noncommercial · 0.9</sub><br />
+      A desktop SoundCloud player for the Mac: themes that take their colour from the cover art, a floating mini-player, a MilkDrop visualizer, a 10-band EQ, lyrics, an ad blocker and listening stats that stay on your machine. Sandboxed pages with a strict CSP, 1,135 unit tests in CI, and a security audit before the first public release. Started as a fork of BetterSoundCloud.<br />
+      <sub><a href="https://github.com/jedbrnth-eng/bettermusicmac#readme">Screenshots</a> · <a href="https://github.com/jedbrnth-eng/bettermusicmac/releases/latest">Latest release</a></sub>
+    </td>
+  </tr>
+</table>
+
 ### Stack
 
-`Godot` · `Swift` · `SwiftUI` · `Metal` · `TypeScript` · `Next.js` · `Python` · `ffmpeg` · `Three.js / WebGL` · `GitHub Actions`
+`Godot` · `Swift` · `SwiftUI` · `Metal` · `Electron` · `TypeScript` · `Next.js` · `Python` · `ffmpeg` · `Three.js / WebGL` · `GitHub Actions`
 
 ### Outside the editor
 
